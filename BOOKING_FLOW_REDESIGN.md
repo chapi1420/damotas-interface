@@ -1,4 +1,4 @@
-# Dental Clinic Web App – Booking Flow Redesign Documentation
+denta# Dental Clinic Web App – Booking Flow Redesign Documentation
 
 ## 1. Introduction
 
